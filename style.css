@@ -1,0 +1,137 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-image: url(kepek/hatter.jpg);
+}
+main{
+    display: grid;
+    grid-template-columns: 3fr;
+    gap: 10px;
+    background-color: white;
+    max-width: 1000px;
+    width: 100%;
+    margin: auto;
+    grid-template-areas: 
+    "h h h"
+    "n a as"
+    "f f f"
+    ;   
+}
+header{
+    background-image: url(kepek/fejlec.jpg);
+    grid-area: h;
+    height: 100px;
+    padding: 1%;
+    text-align: center;
+    color: white; 
+}
+nav ul{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 150px ;
+}
+nav ul li{
+    display: grid;
+    border: 1px solid rgb(73, 130, 238);
+    border-radius: 10px;
+    background-color: rgb(73, 130, 238);
+    padding: 1px;
+    text-align: center;
+}
+nav{
+    grid-area: n;
+}
+nav ul a{
+    text-decoration: none;
+    color: white;
+}
+article{
+    padding: 30px;
+    text-align: center;
+    grid-area: a;
+}
+footer{
+    background-color: rgb(73, 130, 238);
+    grid-area: f;
+    height: 50px;
+    text-align: center;
+}
+.Felsokepek img{
+    border-radius: 10px;
+    border: 1px solid grey;
+    width: 100%;
+    padding: 10px;
+    box-shadow: 5px 10px #cab9b9;
+    margin: 10px;
+    float: left;
+    transform: rotate(-8deg);
+}
+
+.Felsokepek{
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    gap: 30px;
+    margin-bottom: 80px;
+}
+.Alsokepek img{
+    border-radius: 10px;
+    border: 1px solid grey;
+    width: 100%;
+    display: grid;
+    padding: 10px;
+    box-shadow: 5px 10px #cab9b9;
+    margin: 10px;
+    float: left;
+    transform: rotate(7deg);
+}
+.Alsokepek{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+aside{
+    border: 1px solid grey;
+    border-radius: 10px;
+    gap: 30px;
+    grid-area: as;
+    padding: 10px;
+}
+table{
+    border-collapse: collapse;
+}
+tr{
+    border-bottom: 1px solid blue;
+}
+tr:nth-child(odd) {
+    background-color: aquamarine;
+}
+
+@media screen and (max-width:800px){
+    nav ul{
+        grid-template-columns: 1fr;
+    }
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "h"
+            "n"
+            "a"
+            "as"
+            "f"
+        ;
+    }
+    nav ul{
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+    aside{
+        margin: auto;
+    }
+    table{
+        margin: auto;
+    }
+}
+
+
+
